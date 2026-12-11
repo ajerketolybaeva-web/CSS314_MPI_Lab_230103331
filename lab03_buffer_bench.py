@@ -1,3 +1,11 @@
+'Experimental Results\n\n--- lab03.txt ---\nRank: 0, PID: 35304\nUsername: akerketolybaeva\nHostname: MacBook-Air-Akerke-3.local\nSeed: 4212823542\nRank: 1, PID: 35305\nRank: 3, PID: 35307\nRank: 2, PID: 35306\nMatrix shape: (4096, 4096)\nMatrix size: 128.0 MiB\n\n--- Non-contiguous slice test ---\nExpected error: BufferError\nMessage: dlpack: buffer is not contiguous\n\n--- Timing Results ---\nMethod                         Mean time (ms)\n---------------------------------------------\ncomm.bcast                             70.745\ncomm.Bcast                             13.914\n---------------------------------------------\nSpeedup: 5.085x\n\nNon-contiguous slice: (4096, 2048)\nContiguous: False\nRanks reporting error: 4\nCorrected buffer verification: PASSED\nLAB 03 PASSED\n'
+# Analysis:
+# Lowercase bcast uses Python object serialization.
+# Uppercase Bcast directly communicates NumPy buffers,
+# avoiding Python pickle serialization overhead.
+# The slice M[:, ::2] is non-contiguous in memory.
+# np.ascontiguousarray creates a contiguous buffer
+# suitable for direct MPI communication.
 
 from mpi4py import MPI
 import numpy as np
