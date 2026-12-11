@@ -1,0 +1,35 @@
+Rank: 3, PID: 35594
+Rank: 2, PID: 35593
+Rank: 0, PID: 35591
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Processes: 4
+Filename: output_4212823542.bin
+Rank: 1, PID: 35592
+Rank 0: elements=25000, offset=0 bytes
+Rank 3: elements=25000, offset=600000 bytes
+Rank 1: elements=25000, offset=200000 bytes
+Rank 2: elements=25000, offset=400000 bytes
+
+--- File Verification ---
+Elements per rank: 25000
+Total elements: 100000
+Expected file size: 800000 bytes
+Actual file size: 800000 bytes
+
+--- Binary Layout ---
+Rank 0: first=4212823542, last=4212848541
+Rank 1: first=4212923542, last=4212948541
+Rank 2: first=4213023542, last=4213048541
+Rank 3: first=4213123542, last=4213148541
+
+--- Performance ---
+Write time: 0.00505200 s
+Throughput: 158.353 MB/s
+
+File size verification: PASSED
+Data ordering: PASSED
+Exact equality: PASSED
+Binary file cleanup: PASSED
+LAB 13 PASSED

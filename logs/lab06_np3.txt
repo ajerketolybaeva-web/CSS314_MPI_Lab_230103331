@@ -1,0 +1,26 @@
+Rank: 0, PID: 35408
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Processes: 3
+Rank: 2, PID: 35410
+Array length: 1042
+Rank: 1, PID: 35409
+
+--- Faulty Version Analysis ---
+Elements lost: 1
+
+--- Corrected Distribution ---
+Counts: [348, 347, 347]
+Displacements: [0, 348, 695]
+Rank 1: received 347 elements
+Rank 0: received 348 elements
+Rank 2: received 347 elements
+
+--- Verification ---
+Original length: 1042
+Reconstructed length: 1042
+Maximum error: 0.0
+Lost elements: 0
+Zero-tolerance verification: PASSED
+LAB 06 PASSED with 3 ranks

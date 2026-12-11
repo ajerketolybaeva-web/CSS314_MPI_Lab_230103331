@@ -1,0 +1,25 @@
+Rank: 0, PID: 35533
+Rank: 1, PID: 35534
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+
+--- Matrix Configuration ---
+Matrix shape: (1000, 1000)
+Selected column: 542
+Matrix size: 8000000 bytes
+Vector datatype size: 8000
+Rank 1 received 1000 elements
+
+--- Verification ---
+Elements transferred: 1000
+Shared memory view: True
+Bit-for-bit equality: True
+Transfer time: 0.00013800 s
+
+First 5 received values:
+[0.97927744 0.19639712 0.3225511  0.65110456 0.33612828]
+
+Derived datatype cleanup: PASSED
+Zero-copy column transfer: PASSED
+LAB 11 PASSED

@@ -1,0 +1,39 @@
+Rank: 0, PID: 35467
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Processes: 6
+Rank: 1, PID: 35468
+Rank: 4, PID: 35471
+Rank: 2, PID: 35469
+Rank: 5, PID: 35472
+Rank: 3, PID: 35470
+
+--- Configuration ---
+Values per rank: 50000
+Total values: 300000
+Top K: 12
+
+--- Top 12 Results ---
+Position    MPI Result            Serial Result
+----------------------------------------------------------
+1           0.999999341648171     0.999999341648171
+2           0.999991069509033     0.999991069509033
+3           0.999989877517149     0.999989877517149
+4           0.999986465716062     0.999986465716062
+5           0.999980664077771     0.999980664077771
+6           0.999973070749459     0.999973070749459
+7           0.999972936677139     0.999972936677139
+8           0.999970294325640     0.999970294325640
+9           0.999969973803857     0.999969973803857
+10          0.999969558408374     0.999969558408374
+11          0.999965694806716     0.999965694806716
+12          0.999963273915740     0.999963273915740
+
+--- Verification ---
+Maximum error: 0.0
+Reduction time: 0.00269000 s
+Top-K verification: PASSED
+Custom MPI operation freed
+Custom datatype freed
+LAB 08 PASSED

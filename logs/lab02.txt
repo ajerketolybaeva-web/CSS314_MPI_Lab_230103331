@@ -1,0 +1,69 @@
+Rank=0, PID=35287
+Rank=1, PID=35288
+Rank 0: checksum verified
+Rank 1: checksum verified
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+
+--- Eager limit binary search ---
+
+32768 bytes: DEADLOCK/TIMEOUT
+Rank=0, PID=35248
+Rank=1, PID=35249
+Rank 0: checksum verified
+Rank 1: checksum verified
+1024 bytes: PASS
+Rank=0, PID=35251
+Rank=1, PID=35252
+4096 bytes: DEADLOCK/TIMEOUT
+Rank=0, PID=35256
+Rank 0: checksum verified
+Rank=1, PID=35257
+Rank 1: checksum verified
+2048 bytes: PASS
+
+--- Results ---
+First tested deadlock: 4096 bytes
+Threshold refinement:
+Rank=0, PID=35259
+Rank=1, PID=35260
+Rank 1: checksum verified
+Rank 0: checksum verified
+3072 bytes: PASS
+Rank=0, PID=35262
+Rank=1, PID=35263
+Rank 1: checksum verified
+Rank 0: checksum verified
+3584 bytes: PASS
+Rank=0, PID=35265
+Rank=1, PID=35266
+Rank 1: checksum verified
+Rank 0: checksum verified
+3840 bytes: PASS
+Rank=0, PID=35268
+Rank=1, PID=35269
+Rank 1: checksum verified
+Rank 0: checksum verified
+3968 bytes: PASS
+Rank=0, PID=35272
+Rank=1, PID=35273
+4032 bytes: DEADLOCK/TIMEOUT
+Rank=1, PID=35279
+Rank=0, PID=35278
+Rank 0: checksum verified
+Rank 1: checksum verified
+4000 bytes: PASS
+Rank=1, PID=35282
+Rank=0, PID=35281
+Rank 0: checksum verified
+Rank 1: checksum verified
+4016 bytes: PASS
+Rank=1, PID=35285
+Rank=0, PID=35284
+4024 bytes: DEADLOCK/TIMEOUT
+Largest successful: 4016 bytes
+Smallest timeout: 4024 bytes
+
+--- Sendrecv verification ---
+LAB 02 PASSED

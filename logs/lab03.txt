@@ -1,0 +1,27 @@
+Rank: 0, PID: 35304
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Rank: 1, PID: 35305
+Rank: 3, PID: 35307
+Rank: 2, PID: 35306
+Matrix shape: (4096, 4096)
+Matrix size: 128.0 MiB
+
+--- Non-contiguous slice test ---
+Expected error: BufferError
+Message: dlpack: buffer is not contiguous
+
+--- Timing Results ---
+Method                         Mean time (ms)
+---------------------------------------------
+comm.bcast                             70.745
+comm.Bcast                             13.914
+---------------------------------------------
+Speedup: 5.085x
+
+Non-contiguous slice: (4096, 2048)
+Contiguous: False
+Ranks reporting error: 4
+Corrected buffer verification: PASSED
+LAB 03 PASSED

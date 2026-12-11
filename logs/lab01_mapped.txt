@@ -1,0 +1,14 @@
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Processes: 6
+----------------------------------------------------------------------------------------------------
+Rank    PID       PPID      Processor                     Affinity
+----------------------------------------------------------------------------------------------------
+0       35194     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+1       35195     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+2       35196     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+3       35197     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+4       35198     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+5       35199     35192     MacBook-Air-Akerke-3.local    Unavailable on macOS
+----------------------------------------------------------------------------------------------------

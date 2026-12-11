@@ -1,0 +1,56 @@
+Rank: 2, PID: 35360
+Rank: 3, PID: 35361
+Rank: 0, PID: 35358
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Rank: 1, PID: 35359
+Rank: 4, PID: 35362
+Trial 01: arrivals=[(2, 1), (2, 2), (1, 1), (3, 1), (4, 1), (1, 2), (3, 2), (4, 2)], collisions=1
+Trial 02: arrivals=[(4, 1), (4, 2), (3, 1), (2, 1), (1, 1), (2, 2), (3, 2), (1, 2)], collisions=1
+Trial 03: arrivals=[(4, 1), (2, 1), (4, 2), (3, 1), (1, 1), (2, 2), (1, 2), (3, 2)], collisions=1
+Trial 04: arrivals=[(3, 1), (4, 1), (1, 1), (4, 2), (3, 2), (1, 2), (2, 1), (2, 2)], collisions=3
+Trial 05: arrivals=[(1, 1), (3, 1), (3, 2), (1, 2), (4, 1), (2, 1), (4, 2), (2, 2)], collisions=2
+Trial 06: arrivals=[(4, 1), (4, 2), (1, 1), (3, 1), (3, 2), (1, 2), (2, 1), (2, 2)], collisions=3
+Trial 07: arrivals=[(4, 1), (2, 1), (1, 1), (4, 2), (2, 2), (3, 1), (3, 2), (1, 2)], collisions=2
+Trial 08: arrivals=[(4, 1), (4, 2), (2, 1), (1, 1), (3, 1), (2, 2), (3, 2), (1, 2)], collisions=1
+Trial 09: arrivals=[(1, 1), (1, 2), (2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (2, 2)], collisions=2
+Trial 10: arrivals=[(4, 1), (4, 2), (2, 1), (2, 2), (3, 1), (1, 1), (1, 2), (3, 2)], collisions=2
+Trial 11: arrivals=[(2, 1), (2, 2), (1, 1), (3, 1), (4, 1), (1, 2), (3, 2), (4, 2)], collisions=1
+Trial 12: arrivals=[(4, 1), (1, 1), (4, 2), (3, 1), (2, 1), (3, 2), (2, 2), (1, 2)], collisions=1
+Trial 13: arrivals=[(1, 1), (1, 2), (3, 1), (4, 1), (2, 1), (4, 2), (3, 2), (2, 2)], collisions=1
+Trial 14: arrivals=[(1, 1), (2, 1), (1, 2), (3, 1), (4, 1), (2, 2), (3, 2), (4, 2)], collisions=1
+Trial 15: arrivals=[(3, 1), (1, 1), (2, 1), (4, 1), (4, 2), (2, 2), (3, 2), (1, 2)], collisions=0
+Trial 16: arrivals=[(1, 1), (4, 1), (3, 1), (4, 2), (1, 2), (3, 2), (2, 1), (2, 2)], collisions=3
+Trial 17: arrivals=[(3, 1), (1, 1), (3, 2), (4, 1), (2, 1), (1, 2), (4, 2), (2, 2)], collisions=1
+Trial 18: arrivals=[(4, 1), (2, 1), (3, 1), (2, 2), (1, 1), (4, 2), (1, 2), (3, 2)], collisions=1
+Trial 19: arrivals=[(4, 1), (1, 1), (2, 1), (4, 2), (1, 2), (3, 1), (2, 2), (3, 2)], collisions=2
+Trial 20: arrivals=[(4, 1), (2, 1), (3, 1), (3, 2), (1, 1), (4, 2), (2, 2), (1, 2)], collisions=1
+
+--- Faulty Implementation Results ---
+Total trials: 20
+Out-of-order trials: 19
+Total collisions: 30
+Frequency: 95.00%
+
+--- Corrected Implementation ---
+Phase 1: worker=1, value=4212823643
+Phase 1: worker=2, value=4212823743
+Phase 1: worker=4, value=4212823943
+Phase 1: worker=3, value=4212823843
+Phase 2: worker=1, value=4212823644
+Phase 2: worker=2, value=4212823744
+Phase 2: worker=4, value=4212823944
+Phase 2: worker=3, value=4212823844
+
+--- Final Verification ---
+Worker 1, Phase 1: 4212823643
+Worker 1, Phase 2: 4212823644
+Worker 2, Phase 1: 4212823743
+Worker 2, Phase 2: 4212823744
+Worker 3, Phase 1: 4212823843
+Worker 3, Phase 2: 4212823844
+Worker 4, Phase 1: 4212823943
+Worker 4, Phase 2: 4212823944
+Phase reconstruction: PASSED
+LAB 05 PASSED

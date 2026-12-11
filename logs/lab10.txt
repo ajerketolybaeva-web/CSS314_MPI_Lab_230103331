@@ -1,0 +1,61 @@
+Rank: 2, PID: 35517
+Rank: 4, PID: 35519
+Rank: 1, PID: 35516
+Rank: 3, PID: 35518
+Rank: 0, PID: 35515
+Rank: 5, PID: 35520
+Username: akerketolybaeva
+Hostname: MacBook-Air-Akerke-3.local
+Seed: 4212823542
+Grid dimensions: [3, 2]
+
+--- Cartesian Topology ---
+Rank=0, Cart rank=0, Coords=[0, 0], N=4, S=2, W=1, E=1
+Rank=1, Cart rank=1, Coords=[0, 1], N=5, S=3, W=0, E=0
+Rank=2, Cart rank=2, Coords=[1, 0], N=0, S=4, W=3, E=3
+Rank=3, Cart rank=3, Coords=[1, 1], N=1, S=5, W=2, E=2
+Rank=4, Cart rank=4, Coords=[2, 0], N=2, S=0, W=5, E=5
+Rank=5, Cart rank=5, Coords=[2, 1], N=3, S=1, W=4, E=4
+
+--- Mass Conservation ---
+Step 0: 1225113.599999999860
+Step 125: 1225113.600000008009
+Absolute drift: 8.149072527885e-09
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+Traceback (most recent call last):
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+Traceback (most recent call last):
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+Traceback (most recent call last):
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+Traceback (most recent call last):
+  File "/Users/akerketolybaeva/Desktop/mpi-parallel-lab/lab10_stencil_2d.py", line 165, in <module>
+    assert drift < 1e-9, (
+           ^^^^^^^^^^^^
+AssertionError: Mass conservation failed: 8.149072527885437e-09
+--------------------------------------------------------------------------
+
+prterun detected that one or more processes exited with non-zero status,
+thus causing the job to be terminated. The first process to do so was:
+
+   Process name: [prterun-MacBook-Air-Akerke-3-35513@1,5]
+   Exit code:    1
+--------------------------------------------------------------------------
